@@ -37,6 +37,9 @@ Burger Shop JS project/
 │   ├── burgerShop.page.js
 │   ├── contacts.page.js
 │   └── menuPlanner.page.js
+├── screenshoots/             # Screenshoots of test results
+│   ├── CI pipeline.png          
+│   └── Excecuted tests.png 
 ├── tests/
 │   ├── smoke/               # 15 Smoke tests (SMK-01 .. SMK-15)
 │   └── e2e/                 # 5 End-to-End user flows (E2E-01 .. E2E-05)
