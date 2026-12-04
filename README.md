@@ -43,6 +43,7 @@ Burger Shop JS project/
 ├── tests/
 │   ├── smoke/               # 15 Smoke tests (SMK-01 .. SMK-15)
 │   └── e2e/                 # 5 End-to-End user flows (E2E-01 .. E2E-05)
+|   └── performance/         # Lighthouse performance & accessibility audit (PERF-01)
 ├── utils/
 │   └── testData.js          # Faker data generators (users, calorie profiles, inquiries)
 ├── playwright.config.js     # Playwright configuration (browsers, baseURL, retries, reporters)
